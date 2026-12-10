@@ -29,14 +29,26 @@ It's however technically possible to use a Yaesu FT-65E on PMR446:
     * DCS:
       * **11 : DCS-code** : e.g. RX : 754, TX : 754
       * **29 : SQL Type** : DCS
-6. Monitor / Tone calling.  The monitor button can be repurposed to send tone calling signals:
-    * **9 : MONI/T.CALL** : 
-      * MONITOR : monitor button is used to open squelch
-      * other settings are for tone burst
+12. DTMF Set
+    * Mode : manual
+    When transmitting, press a DTMF key on the key pad and it will be sent.  You'll also hear it in your speaker.  The speaker volume is fixed.  Rotating the volume knob will not make it louder or more silent.
      
+### More settings
+* Monitor / Tone calling.  The monitor button can be repurposed to send tone calling signals:
+    * **19 : MONI/T.CALL** : 
+      * MONITOR : monitor button is used to open squelch
+      * T-CALL1000 : Pushing the MONITOR button will generate a 1 kHz tone (will be sent to speaker at a non-adjustable volume and will be transmitted as well).  No need to press the TX-button for that.
+* **26 RF SQL**
+  * 8 squelch levels : S-1 to S-FULL
+  * Squelch closed : 1 Vdc on audio output
+  * Squelch open : 
+    * 2.75 V average on audio output
+    * Green LED will be ON.
+ 
+
 ### Antenna
 During the tests:
-* Set the TX power level (32:TX PWR) to LOW (0.5W)
+* Set the TX power level (**32:TX PWR**) to LOW (0.5W)
 * Replace the antenna by an RP-SMA to SMA adapter and add a 50Ω terminator.
 
 ### Audio IO

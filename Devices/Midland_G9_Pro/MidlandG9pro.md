@@ -6,7 +6,7 @@
 * Costs around €80 - €100.
 
 ## Disadvantages
-* LCD-screen viewing angle is limited.
+* LCD-screen viewing angle is limited, especially in the 12 o'clock position with the backlight on.
  
 ## Radio settings
 ### TX-output power
@@ -31,8 +31,14 @@ The radio can work with two different PMR-channel sets:
 ### Squelch
 Opening the squelch/monitor : keep pressed for about 2 seconds both ▲▼ at the same time. Follow the same procedure to deactivate the function, or
 switch off and on the radio.
+* Squelch closed : 140 mV DC on audio output
+* Squelch open : 
+  * 1.80 V average on audio output
+  * "RX" will be shown on the display
 
 #### DCS codes
+Squelch can be set open or closed.  No further settings
+
 <img src="./doc/104-DCS-codes.jpg" alt="DCS-codes" style="width:300px"/>
 
 #### CTCSS codes
